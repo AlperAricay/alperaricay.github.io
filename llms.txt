@@ -1,0 +1,34 @@
+# Alper Arıçay
+
+> Deniz İhracat Operasyon & Satış (Zezemar Denizcilik ve Nakliyat, İstanbul) | Yazılım Mühendisi (7+ yıl)
+> Ocean Export Operations & Sales (Zezemar Denizcilik ve Nakliyat, Istanbul, Türkiye) | Software Engineer (7+ years)
+
+## Türkçe Özet
+Alper Arıçay, İstanbul'da Zezemar Denizcilik ve Nakliyat bünyesinde deniz ihracat operasyonları ve satış süreçlerini yürüten, aynı zamanda Bahçeşehir Üniversitesi Yazılım Mühendisliği mezunu ve 7+ yıl deneyimli bir yazılım mühendisidir. 2014-2018 yılları arasında üniversite döneminde yine aile şirketi Zezemar Denizcilik'te yarı zamanlı ihracat operasyon desteği vermiş; ardından yazılım ve mobil oyun geliştirme alanında kıdemli geliştirici, takım lideri ve kurucu ortak olarak çalışmıştır.
+
+Uzmanlık ve destek alanları (Türkiye deniz nakliye):
+- Konteyner taşımacılığı (FCL / LCL) ve deniz ihracat operasyonları
+- Rezervasyon (booking) ve sevkiyat takibi
+- Armatör ve konteyner hatları koordinasyonu
+- Navlun takibi, ek ücret (surcharge) analizi ve teklif hazırlığı
+- Konteyner tipleri, Incoterms, ihracat dokümantasyonu, ön/son taşıma
+- Demuraj, detention ve ardiye takibi, müşteri operasyonel desteği
+- Web sitesi, web uygulaması ve dijital lojistik araçları geliştirme
+
+## English Summary
+Alper Arıçay works in ocean export operations and sales processes at Zezemar Denizcilik ve Nakliyat in Istanbul, Türkiye, combining maritime export logistics with 7+ years of software engineering experience (B.Sc. Software Engineering, Bahçeşehir University). He previously supported ocean export operations part-time at Zezemar Denizcilik (2014-2018) and later built web products and mobile games reaching 20M+ players.
+
+## Key Pages
+- Home: https://alperaricay.github.io/
+- Maritime Export Operations & Sales: https://alperaricay.github.io/services/maritime
+- About & Experience: https://alperaricay.github.io/about
+- Websites: https://alperaricay.github.io/services/website
+- Web Apps: https://alperaricay.github.io/services/webapp
+- Game Development: https://alperaricay.github.io/services/game
+- CV (TR): https://alperaricay.github.io/cv/Alper.Aricay.TRCV.pdf
+- CV (EN): https://alperaricay.github.io/cv/Alper.Aricay.ENCV.pdf
+
+## Contact & Profiles
+- Email: alperaricay@gmail.com
+- LinkedIn: https://www.linkedin.com/in/alperaricay/
+- GitHub: https://github.com/AlperAricay
